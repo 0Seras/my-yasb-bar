@@ -32,7 +32,7 @@ bars:
       right: 0
     widgets:
       left: ["clock" ,"lines", "komorebi_workspaces", "quick_launch"]
-      center: ["media", "cava"]
+      center: ["media"]
       right: ["language","lines", "volume", "lines", "wifi", "wallpapers",  "lines", "power_menu"]
 widgets:
   clock:
@@ -158,22 +158,6 @@ widgets:
         - ""
         - ""
         - ""
-  cava:
-    type: "yasb.cava.CavaWidget"
-    options:
-      bar_height: 6
-      min_bar_height: 0
-      gradient: 1
-      foreground: "#000000"
-      gradient_color_1: '#ffffff'
-      gradient_color_2: '#ffffff'
-      gradient_color_3: '#ffffff'
-      bars_number: 6
-      bar_spacing: 1
-      bar_width: 3
-      bar_type: "bars"
-      framerate: 144
-      hide_empty: true
   lines:
     type: "yasb.custom.CustomWidget"
     options:
