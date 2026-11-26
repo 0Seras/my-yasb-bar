@@ -6,11 +6,10 @@
     --font: "JetBrains Mono NFP";
 }
 /* ---------- THEME: pywal (ignore if not using pywal/pywal16) ---------- */
-/*
 :root {
     --text: var(--foreground);
-    --text-empty: var(--color7);
-    --text-populated: var(--color7);
+    --text-empty: var(--color6);
+    --text-populated: var(--color1);
     --accent: var(--color5);
     --accent-text: var(--color0);
     --blue: var(--color5);
@@ -36,6 +35,7 @@
     --accentText: var(--color0);
 }
 /* ---------- THEME: Catppuccin black background  ---------- */
+/*
 :root {
     --background: #000000;
     --text: #FFFFFF;
@@ -281,6 +281,7 @@
     --gallery-bg-dark: rgba(46, 56, 60, 0.7);
     --gallery-bg: rgba(46, 56, 60, 0.01);
 }
+
 
 /* GLOBAL */
 * {
