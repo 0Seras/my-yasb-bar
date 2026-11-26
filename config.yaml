@@ -139,6 +139,9 @@ widgets:
       image_path: "C:\\Users\\DELL\\.config\\Wallpapers"
       change_automatically: false
       update_interval: 60
+      run_after: # run pywal after every wallpaper change
+        - 'powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\Users\DELL\.config\update-theme.ps1" -Image "{image}" -NoWallpaper'
+      engine:
       engine:
         enabled: true
         animation: circle #split/diamond/slide_top/circle
