@@ -734,44 +734,7 @@
 .wifi-widget .widget-container .label.alt {
     margin: 0px 6px;
 }
-/* Komorebi-active-layout */
-.komorebi-active-layout {}
-.komorebi-active-layout .widget-container {}
-.komorebi-active-layout .label {
-    font-family: var(--system-font);
-    padding-bottom: 1px;
-}
-/* Komorebi-layout-menu (scaled to 80%) */
-.komorebi-layout-menu {
-    background-color: var(--background);
-    border-radius: 6px;
-    border: 1px solid var(--overlay0);
-    color: var(--text);
-}
-.komorebi-layout-menu .menu-item {
-    padding: 6px 13px;
-    font-size: 11px;
-    color: var(--text);
-    font-weight: var(--fontWeight);
-    margin: 1px 1px;
-}
-.komorebi-layout-menu .menu-item-icon {
-    color: var(--text);
-    font-size: 11px;
-}
-.komorebi-layout-menu .menu-item-text {
-    font-family: var(--system-font);
-    padding-left: 3px;
-    font-size: 11px;
-}
-.komorebi-layout-menu .menu-item:hover {
-    background-color: var(--hover);
-    border-radius: var(--border-radius);
-}
-.komorebi-layout-menu .separator {
-    max-height: 1px;
-    background-color: var(--border);
-}
+
 /* Power Menu*/
 
 .power-menu-widget,
