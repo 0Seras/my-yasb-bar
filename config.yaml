@@ -1,4 +1,4 @@
-watch_stylesheet: true
+watch_stylesheet: false
 watch_config: true
 debug: false
 komorebi:
@@ -31,7 +31,7 @@ bars:
       bottom: 0
       right: 0
     widgets:
-      left: ["clock" , "lines", "komorebi_active_layout", "lines", "komorebi_workspaces", "quick_launch"]
+      left: ["clock" ,"lines", "komorebi_workspaces", "quick_launch"]
       center: ["media", "cava"]
       right: ["language","lines", "volume", "lines", "wifi", "wallpapers",  "lines", "power_menu"]
 widgets:
@@ -51,41 +51,6 @@ widgets:
       label_workspace_active_btn: "{index}"
       label_workspace_populated_btn: "{index}"
       hide_empty_workspaces: true
-  komorebi_active_layout:
-    type: "komorebi.active_layout.ActiveLayoutWidget"
-    options:
-      hide_if_offline: true
-      label: "{layout_name}"
-      layouts: ['bsp', 'columns', 'rows', 'grid', 'vertical_stack', 'horizontal_stack', 'ultrawide_vertical_stack','right_main_vertical_stack']
-      layout_icons:
-        bsp: "\uebeb"
-        columns: "\uebf7"
-        rows: "\uec01"
-        grid: "\udb81\udf58"
-        scrolling: "\uebf7"
-        vertical_stack: "\uebee"
-        horizontal_stack: "\uebf0"
-        ultrawide_vertical_stack: "\uebee"
-        right_main_vertical_stack: "\uebf1"
-        monocle: "\uf06f"
-        maximized: "\uf06f"
-        floating: "\uf2d2"
-        paused: "\udb83\udf89"
-        tiling: "\udb81\ude40"
-      callbacks:
-        on_left: 'toggle_layout_menu'
-        on_middle: 'next_layout'
-        on_right: 'prev_layout'
-      layout_menu:
-        blur: false
-        round_corners: true
-        round_corners_type: "normal" ##normal / small
-        border_color: "System" ##System / none / Hex color
-        alignment: "left" ##left / right / center
-        direction: "down" ##up / down
-        offset_top: 5
-        offset_left: 0
-        show_layout_icons: true    
   volume:
     type: "yasb.volume.VolumeWidget"
     options:
