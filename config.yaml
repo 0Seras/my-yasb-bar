@@ -1,4 +1,4 @@
-watch_stylesheet: false
+watch_stylesheet: true
 watch_config: true
 debug: false
 komorebi:
@@ -31,18 +31,28 @@ bars:
       bottom: 0
       right: 0
     widgets:
-      left: ["clock" ,"lines", "komorebi_workspaces", "quick_launch"]
+      left: ["clock" ,"lines", "komorebi_workspaces", "quick_launch",]
       center: ["media"]
-      right: ["language","lines", "volume", "lines", "wifi", "wallpapers",  "lines", "power_menu"]
+      right: ["volume", "lines", "wifi", "wallpapers",  "lines", "power_menu"]
 widgets:
   clock:
     type: "yasb.clock.ClockWidget"
     options:
-      label: "{%H:%M:%S} "
-      timezones: []
-      callbacks:
-        on_left: "do_nothing"
-        on_right: "do_nothing"
+      label: "{%H:%M}"
+      label_alt: "{%A %d %B %Y %H:%M}"
+      tooltip: true
+      calendar:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"    #normal/small
+        alignment: "left"       #right/left/center
+        direction: "down"
+        offset_top: 5
+        offset_left: 10       
+        show_holidays: true
+        holiday_color: "#FF6E00"
+        country_code: "VN"
+        extended: false
   komorebi_workspaces:
     type: "komorebi.workspaces.WorkspaceWidget"
     options:
@@ -106,7 +116,6 @@ widgets:
       update_interval: 60
       run_after: # run pywal after every wallpaper change
         - 'powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\Users\DELL\.config\update-theme.ps1" -Image "{image}" -NoWallpaper'
-      engine:
       engine:
         enabled: true
         animation: circle #split/diamond/slide_top/circle
@@ -204,24 +213,3 @@ widgets:
         cancel:
         - ''
         - Cancel
-  language:
-    type: "yasb.language.LanguageWidget"
-    options:
-      label: "{lang[language_code]}"
-      label_alt: "{lang[full_name]}"
-      update_interval: 60
-      callbacks:
-        on_left: "toggle_menu"
-        on_middle: "do_nothing"
-        on_right: "toggle_label"
-      language_menu:
-        blur: false
-        round_corners: true
-        round_corners_type: "normal"
-        border_color: "system"
-        alignment: "right"
-        direction: "down"
-        offset_top: 5
-        offset_left: 0
-        show_layout_icon: true
-        layout_icon: "\udb80\udf0c"
