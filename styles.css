@@ -8,8 +8,8 @@
 /* ---------- THEME: pywal (ignore if not using pywal/pywal16) ---------- */
 :root {
     --text: var(--foreground);
-    --text-empty: var(--color6);
-    --text-populated: var(--color1);
+    --text-empty: var(--color8);
+    --text-populated: var(--color8);
     --accent: var(--color5);
     --accent-text: var(--color0);
     --blue: var(--color5);
