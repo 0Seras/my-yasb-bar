@@ -830,67 +830,61 @@
 .power-menu-compact .label.hover {
     color: var(--accentText);
 }
-/* Language-Widget */
-.language-widget,
-.language-widget .label,
-.language-widget .icon {
-    font-size: 11px;
-    padding: 0 2px;
-    margin: 0 2px;
+/* Clock & Calendar  */
+.clock-widget .widget-container .label {
+    padding: 0px 0px 0px;
 }
-.language-menu {
+.calendar {
     background-color: var(--background);
-    min-width: 300px;
     border: 1px solid var(--overlay0);
-    border-radius: 6px ;
+    border-radius: 6px;
     color: var(--text);
+    padding: 10px; /* Thêm padding để nội dung không dính sát mép hộp */
 }
-.language-menu .header {
-    color: transparent;
-    padding-bottom: -12px;
+.calendar .calendar-table,
+.calendar .calendar-table::item {
+    background-color: transparent;
+    color: var(--text);
+    margin: 0;
+    padding: 4px; /* Thêm padding cho từng ô lịch để hover nhìn đẹp hơn */
+    border: none;
+    outline: none;
 }
-.language-menu .footer {
-    color: transparent;
-    padding-top: -12px;
-}
-.language-menu .language-item {
-    padding: 6px 12px;
-    margin: 4px 4px;
-    border-radius: var(--border-radius);
-}
-.language-menu .language-item.active {
-    background-color: var(--background2);
+.calendar .calendar-table::item:hover {
+    background-color: var(--surface0); /* Đổi sang surface0 giống bên popup cho nhẹ nhàng */
+    color: var(--text);
     border-radius: 4px;
+}
+.calendar .calendar-table::item:selected {
+    background-color: var(--accent);
+    color: var(--accentText);
+    border: none;
+    outline: none;
+    border-radius: 4px;
+}
+.calendar .day-label {
+    margin-top: 20px;
+}
+.calendar .day-label,
+.calendar .month-label {
+    font-size: 13px;
     color: var(--text);
-    border-radius: var(--border-radius3);
+    font-weight: 700;
+    min-width: 180px;
+    max-width: 180px;
 }
-.language-menu .language-item:hover {
-    background-color: var(--hover);
-    color: var(--text);
-    border-radius: var(--border-radius3);
+.calendar .month-label {
+    font-weight: normal;
+    margin-bottom: 12px;
 }
-.language-menu .language-item.active:hover {
-    background-color: var(--hover);
-    border-radius: var(--border-radius3);
-}
-.language-menu .language-item .code {
+.calendar .date-label {
+    font-size: 77px;
     font-weight: 900;
-    font-size: 14px;
-    min-width: 40px;
-    text-transform: uppercase;
-}
-.language-menu .language-item .icon {
-    font-size: var(--iconSize);
-    margin-right: 8px;
     color: var(--text);
+    margin-top: -20px;
 }
-.language-menu .language-item .name {
-    font-weight: var(--fontWeight);
-    font-family: var(--system-font);
-    font-size: 14px;
-}
-.language-menu .language-item .layout {
-    font-weight: var(--fontWeight);
-    font-family: var(--system-font);
-    font-size: var(--fontSize);
+.calendar .holiday-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent);
 }
