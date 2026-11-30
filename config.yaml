@@ -60,7 +60,7 @@ widgets:
       label_workspace_btn: "{index}"
       label_workspace_active_btn: "{index}"
       label_workspace_populated_btn: "{index}"
-      hide_empty_workspaces: true
+      hide_empty_workspaces: false
   volume:
     type: "yasb.volume.VolumeWidget"
     options:
